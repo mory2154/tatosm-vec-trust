@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Generated outputs (regenerate with make_figures.py / reproduce_revision.py)
+figures/
+paper_out/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

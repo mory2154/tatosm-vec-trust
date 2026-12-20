@@ -20,7 +20,7 @@ pd.DataFrame(rows).to_csv(os.path.join(out, "kong2022_sweep.csv"), index=False);
 rows = []
 for tag in ["mixed_bh_onoff", "mixed_collusion"]:
     cfg = E.BASE.replace(**E.SCENARIOS[tag])
-    tr = FCDTrace(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data_most_fcd.xml.gz"), cfg, t_start=28500)
+    tr = FCDTrace(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "most_fcd_27900_29100.xml.gz"), cfg, t_start=28500)
     cfg = cfg.replace(n_requesters=int(tr.n_vehicles * 0.7), n_servers=int(tr.n_vehicles * 0.3))
     for s in range(10):
         rows += E._one(cfg, lambda c, sd: tr, K, s, f"fcd_{tag}", {})

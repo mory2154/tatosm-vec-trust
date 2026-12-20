@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "TATOSM: credibility-weighted multi-feedback trust against colluding recommenders for task offloading in vehicular edge computing"
+type: software
+authors:
+  - family-names: Fofana
+    given-names: Namory
+    email: moryfofana3436@gmail.com
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/YOUR-ACCOUNT/tatosm"
+keywords:
+  - vehicular edge computing
+  - task offloading
+  - trust management
+  - collusion
+  - simulation
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Fofana
+      given-names: Namory
+  title: "Credibility-Weighted Multi-Feedback Trust against Colluding Recommenders for Task Offloading in Vehicular Edge Computing"
+  status: submitted
+  year: 2026
